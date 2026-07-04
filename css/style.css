@@ -1,0 +1,41 @@
+body {
+    background-color: antiquewhite;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding-top: 80px;
+}
+
+#game-title {
+    font-size: 2.5rem;
+    color: aqua;
+    margin-bottom: 10px;
+}
+
+#pearl-count {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+}
+
+#collect-btn {
+    font-size: 1.2rem;
+    padding: 12px 30px;
+    background-color: aquamarine;
+    color: black;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0.1);
+    border: 1px solid #ccc;
+    transition: background-color 0.2s;
+}
+
+#collect-btn:hover {
+    background-color: #7ffd44;
+}
+
+#game-message {
+    font-size: 1.1rem;
+    margin-top: 25px;
+    font-weight: 500;
+    color: gray;
+}
